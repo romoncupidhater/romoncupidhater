@@ -3,6 +3,10 @@
 src="https://github.com/romoncupidhater/romoncupidhater/blob/ffd5462de62f90964e581df368df46ae1b588b9e/2280b103-4535-4ae0-abc2-2c2eec792e60.gif" />
 
 <br> Call me Wiru or Loc
+
+
+<a href="https://hits.sh/github.com/romoncupidhater/"><img alt="Hits" src="https://hits.sh/github.com/romoncupidhater.svg?style=plastic&label=zero%20zero&color=458fb0&labelColor=413178"/></a>
+
 <!--
 **romoncupidhater/romoncupidhater** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
