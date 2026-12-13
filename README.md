@@ -19,8 +19,9 @@ src="https://github.com/romoncupidhater/romoncupidhater/blob/fd9af4466f438c75058
 
 ## Fav F 
 
-<br>　　　　Xiao/Xaya 
-<br>　　　　Tuan , Qnei 
+<br>　　　　Xiao/Xaya　
+<br>　　　　Tuan , Qnei 　　　　　　　　　　<img src="https://github.com/romoncupidhater/romoncupidhater/blob/e5b3adc32464fd2247c60b564ad248acac45b673/f51d3c00-77f4-43fb-9f87-3fad728d36f0.jpeg" width="100">
+
 
 
 <!--
