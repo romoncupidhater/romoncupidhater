@@ -1,4 +1,4 @@
-## He/Him . 13yo
+## He/Him . Sp8w7 . Sp6w5
 <img width="731" height="583" alt="image" 
 src="https://github.com/romoncupidhater/romoncupidhater/blob/ffd5462de62f90964e581df368df46ae1b588b9e/2280b103-4535-4ae0-abc2-2c2eec792e60.gif" />
 
