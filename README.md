@@ -4,7 +4,7 @@ src="https://github.com/romoncupidhater/romoncupidhater/blob/ffd5462de62f90964e5
 
 <br> 　　　　　　　　　　　　　　　　　Call me Wiru or Loc
 <br>　　　　　　　Bias : Mafioso , 1x1x1x1 , Noli (not forsaken) Nah, i don't really like Forsaken
-<br>　　　　　　　I'm comfortable , i neither hate nor like it . Whatever my sister ships i follow suit
+<br>　　　　　　Ship :　I'm comfortable , i neither hate nor like it . Whatever my sister ships i follow suit
 <br>　　　　　　Don't mistake me for a girl and make fun of my name ; refrain from making 18+ jokes
 
 　　　　　　　　　　　　　　　　<a href="https://hits.sh/github.com/romoncupidhater/"><img alt="Hits" src="https://hits.sh/github.com/romoncupidhater.svg?style=plastic&label=zero%20zero&color=458fb0&labelColor=413178"/></a>
