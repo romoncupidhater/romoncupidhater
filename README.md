@@ -9,6 +9,9 @@ src="https://github.com/romoncupidhater/romoncupidhater/blob/ffd5462de62f90964e5
 
 　　　　　　　　　　　　　　　　<a href="https://hits.sh/github.com/romoncupidhater/"><img alt="Hits" src="https://hits.sh/github.com/romoncupidhater.svg?style=plastic&label=zero%20zero&color=458fb0&labelColor=413178"/></a>
 
+
+<br>　　　　　　　　　I'm very busy and don't have time to play games so pls understand. Also i don't like talking much
+
 <!--
 **romoncupidhater/romoncupidhater** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
